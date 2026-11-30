@@ -1,8 +1,8 @@
 # X1a0He Plugin 2 for macOS 使用说明
 
 ![platform](https://img.shields.io/badge/platform-macos-blue.svg)
-[![release](https://img.shields.io/badge/release-v2.16.0-brightgreen.svg)](https://github.com/X1a0He/X1a0HeWeChatPlugin/releases)
-![support](https://img.shields.io/badge/support-%204.2.1.4-blue.svg)
+[![release](https://img.shields.io/badge/release-v2.17.0-brightgreen.svg)](https://github.com/X1a0He/X1a0HeWeChatPlugin/releases)
+![support](https://img.shields.io/badge/support-%204.2.1.13-blue.svg)
 
 
 ![](images/WeChatMainMockUp.png)
@@ -10,16 +10,16 @@
 
 > ✅ 已在以下环境中测试通过\
 > 💻 设备: M1 Max macOS 27.3 Golden Gate Beta (26C5047e)\
-> 📒 微信版本: 4.2.1.4(270596)\
+> 📒 微信版本: 4.2.1.13(270605)\
 > ❌ 不支持 Intel 版本\
 > ❌ 不支持 MAS 版本
 > 
-> MD5: b2c87a7fa9115556d7907b95ca1becd1\
-> SHA1: 7321c2483f8665124c4854af0ff6dec5ed840755\
-> SHA256: 2bc36836eea3805f6824556a41d8d4450035b8cb1f8e519ef5cfa550878a1ae2\
-> MCP SHA256: 986d8dd0a0bfe6e55c80288d2220d21a87d43e2aa4f14f849725b327041fc61a
+> MD5: 580f0d2b87e66a66f75ec51271fab4c8\
+> SHA1: c6f4996d03254869a1fd1a6fa2cbe26750b6a1d4\
+> SHA256: 7a158a647fddee231049c03499e66e74c0e5ead9a3637333fc28747b75393af2\
+> MCP SHA256: 62bb742f56125eb746ee2b1c437f335dfc5ac6f8df88d5eacef749f249977401
 > 
-> 安装包 pkg SHA 256: 829f80756fae10199f539f85d8fcc9891b2d0ea0edd9b50e636d51ce032069cc
+> 安装包 pkg SHA 256: b455b76b60131c9c4d3b7cc17a7c9538eadbd119b814a2fc548a16c25a354726
 
 # 支持版本(点击版本或立即下载即可下载原版)
 
@@ -27,8 +27,15 @@
 
 |   版本   | 版本号 | 支持 |  需要插件版本   | 下载原版                                                                                          |
 |:--------:|:------:|:----:|:---------------:|---------------------------------------------------------------------------------------------------|
-| 4.2.1.4 | 270596 |  ✅  | 2.16.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.4_270596.dmg) |
-| 4.2.1.3 | 270595 |  ✅  | 2.16.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.3_270595.dmg) |
+| 4.2.1.13 | 270605 |  ✅  | 2.17.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.13_270605.dmg) |
+| 4.2.1.12 | 270604 |  ✅  | 2.17.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.12_270604.dmg) |
+| 4.2.1.11 | 270603 |  ✅  | 2.17.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.11_270603.dmg) |
+| 4.2.1.10 | 270602 |  ✅  | 2.17.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.10_270602.dmg) |
+| 4.2.1.9 | 270601 |  ✅  | 2.17.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.9_270601.dmg) |
+| 4.2.1.8 | 270600 |  ✅  | 2.17.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.8_270600.dmg) |
+| 4.2.1.7 | 270599 |  ✅  | 2.17.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.7_270599.dmg) |
+| 4.2.1.6 | 270598 |  ✅  | 2.17.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.6_270598.dmg) |
+| 4.2.1.5 | 270597 |  ✅  | 2.17.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.5_270597.dmg) |
 
 ## 历史支持版本
 <details>
@@ -164,6 +171,8 @@
 | 4.2.0.52 | 270388 |  ✅  | 2.15.3 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.0.52_270388.dmg) |
 | 4.2.0.53 | 270389 |  ✅  | 2.15.3 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.0.53_270389.dmg) |
 | 4.2.0.54 | 270390 |  ✅  | 2.15.3 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.0.54_270390.dmg) |
+| 4.2.1.3 | 270595 |  ✅  | 2.16.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.3_270595.dmg) |
+| 4.2.1.4 | 270596 |  ✅  | 2.16.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.4_270596.dmg) |
 
 </details>
 
@@ -171,11 +180,14 @@
 
 **更多更新日志，请查看 [更新日志](change-log.md)**
 
-## 2.16.0 (2026.11.20)
+## 2.17.0 (2026.11.30)
 
-1. feat: 支持 4.2.1.3(270595)、4.2.1.4(270596)
-2. feat: 新增【显示消息时间】功能，位于 聊天设置 - 显示消息时间
-3. fix: 修复在部分场景下，多开窗户同时存在，点击通知跳转异常的问题
+1. feat: 新增【自动下载媒体】，位于「聊天设置 → 自动下载媒体」。可按好友或群聊自动下载原图、视频和文件，分别设置大小上限。系统盘剩余空间不足时暂停，空间恢复后继续。
+2. feat: 新增【红包标题规则】，可在全局或指定好友、群聊中设置「只领取」和「不领取」，支持包含、完全匹配和正则表达式。例如，可设为只领取某个群里标题含「测试」的红包。
+3. feat: 新增【视频默认静音设置】，位于「聊天设置」。可分别设置聊天和朋友圈视频。
+4. feat: 整理插件菜单。鼠标／触控板长按语音、侧边栏、发现页和朋友圈的屏蔽选项统一收进【屏蔽界面UI】，插件更新和版本信息统一收进【插件更新与关于】。
+5. fix: 修复聊天中的公众号文章卡片，以及公众号会话里的文章，未按用户设置的方式打开的问题。
+6. perf: 加快 MCP 查询指定日期无聊天记录时的返回速度，减少翻页查看通讯录、会话、收藏表情及导出聊天记录时的内存占用。
 
 <a href="https://www.star-history.com/?repos=X1a0He%2FX1a0HeWeChatPlugin&type=date&legend=top-left">
  <picture>
@@ -193,7 +205,7 @@
     * [最新支持版本](#最新支持版本)
     * [历史支持版本](#历史支持版本)
 * [📝更新日志](#更新日志)
-    * [2.16.0 (2026.11.20)](#2160-20261120)
+    * [2.17.0 (2026.11.30)](#2170-20261130)
 * [目录](#目录)
 * [如何安装](#如何安装)
     * [步骤](#步骤)
