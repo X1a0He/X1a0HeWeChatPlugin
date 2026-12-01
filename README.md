@@ -1,7 +1,7 @@
 # X1a0He Plugin 2 for macOS 使用说明
 
 ![platform](https://img.shields.io/badge/platform-macos-blue.svg)
-[![release](https://img.shields.io/badge/release-v2.17.0-brightgreen.svg)](https://github.com/X1a0He/X1a0HeWeChatPlugin/releases)
+[![release](https://img.shields.io/badge/release-v2.17.1-brightgreen.svg)](https://github.com/X1a0He/X1a0HeWeChatPlugin/releases)
 ![support](https://img.shields.io/badge/support-%204.2.1.13-blue.svg)
 
 
@@ -14,12 +14,12 @@
 > ❌ 不支持 Intel 版本\
 > ❌ 不支持 MAS 版本
 > 
-> MD5: 580f0d2b87e66a66f75ec51271fab4c8\
-> SHA1: c6f4996d03254869a1fd1a6fa2cbe26750b6a1d4\
-> SHA256: 7a158a647fddee231049c03499e66e74c0e5ead9a3637333fc28747b75393af2\
-> MCP SHA256: 62bb742f56125eb746ee2b1c437f335dfc5ac6f8df88d5eacef749f249977401
+> MD5: a3e511d58d91ff9f0012a8651181ef51\
+> SHA1: b89a78abcf842c5d710d505a6263666b979f2098\
+> SHA256: 7d4515eba38a8b46b639f55c24629bd9668d99b0125c6b034f48bb32cb4850ad\
+> MCP SHA256: 3c731646b1b660dfc3ae206936cd9559a7af6435e89592508093af4ae582811a
 > 
-> 安装包 pkg SHA 256: b455b76b60131c9c4d3b7cc17a7c9538eadbd119b814a2fc548a16c25a354726
+> 安装包 pkg SHA 256: 1f8fa7da0882c603a768652554b39a5fd3f3e3acd1780b6bd46660eef77cf9da
 
 # 支持版本(点击版本或立即下载即可下载原版)
 
@@ -180,14 +180,13 @@
 
 **更多更新日志，请查看 [更新日志](change-log.md)**
 
-## 2.17.0 (2026.11.30)
+## 2.17.1 (2026.12.01)
 
-1. feat: 新增【自动下载媒体】，位于「聊天设置 → 自动下载媒体」。可按好友或群聊自动下载原图、视频和文件，分别设置大小上限。系统盘剩余空间不足时暂停，空间恢复后继续。
-2. feat: 新增【红包标题规则】，可在全局或指定好友、群聊中设置「只领取」和「不领取」，支持包含、完全匹配和正则表达式。例如，可设为只领取某个群里标题含「测试」的红包。
-3. feat: 新增【视频默认静音设置】，位于「聊天设置」。可分别设置聊天和朋友圈视频。
-4. feat: 整理插件菜单。鼠标／触控板长按语音、侧边栏、发现页和朋友圈的屏蔽选项统一收进【屏蔽界面UI】，插件更新和版本信息统一收进【插件更新与关于】。
-5. fix: 修复聊天中的公众号文章卡片，以及公众号会话里的文章，未按用户设置的方式打开的问题。
-6. perf: 加快 MCP 查询指定日期无聊天记录时的返回速度，减少翻页查看通讯录、会话、收藏表情及导出聊天记录时的内存占用。
+1. feat: 新增 MCP【通讯录标签查询】。可查看当前账号的全部标签、每个标签的人数和成员名单，也可查看好友资料及其所属标签。
+2. feat: 新增 MCP【好友管理】。可修改或清除好友备注，查看和调整「仅聊天」「不让对方看我的朋友圈」「不看对方朋友圈」三项朋友权限。
+3. feat: 新增 MCP【标签管理】。可新建、重命名和删除标签，也可批量将好友加入或移出指定标签，每次最多 100 人。
+4. fix: 修复【自动下载媒体】的好友和群聊规则无法保存的问题。
+
 
 <a href="https://www.star-history.com/?repos=X1a0He%2FX1a0HeWeChatPlugin&type=date&legend=top-left">
  <picture>
@@ -205,7 +204,7 @@
     * [最新支持版本](#最新支持版本)
     * [历史支持版本](#历史支持版本)
 * [📝更新日志](#更新日志)
-    * [2.17.0 (2026.11.30)](#2170-20261130)
+    * [2.17.1 (2026.12.01)](#2171-20261201)
 * [目录](#目录)
 * [如何安装](#如何安装)
     * [步骤](#步骤)
