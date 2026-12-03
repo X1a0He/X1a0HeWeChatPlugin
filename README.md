@@ -351,4 +351,4 @@ X1a0He Plugin 2 for macOS © X1a0He
 Created on 2025.01.20
 
 > GitHub [@X1a0He](https://github.com/X1a0He/) \
-> Telegram [@X1a0He](https://t.me/X1a0He_bot)
+> Telegram [@X1a0He](https://t.me/X1a0He)
