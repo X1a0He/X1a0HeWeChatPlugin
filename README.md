@@ -1,25 +1,25 @@
 # X1a0He Plugin 2 for macOS 使用说明
 
 ![platform](https://img.shields.io/badge/platform-macos-blue.svg)
-[![release](https://img.shields.io/badge/release-v2.17.1-brightgreen.svg)](https://github.com/X1a0He/X1a0HeWeChatPlugin/releases)
-![support](https://img.shields.io/badge/support-%204.2.1.13-blue.svg)
+[![release](https://img.shields.io/badge/release-v2.18.0-brightgreen.svg)](https://github.com/X1a0He/X1a0HeWeChatPlugin/releases)
+![support](https://img.shields.io/badge/support-%204.2.1.97-blue.svg)
 
 
 ![](images/WeChatMainMockUp.png)
 
 
 > ✅ 已在以下环境中测试通过\
-> 💻 设备: M1 Max macOS 27.3 Golden Gate Beta (26C5047e)\
-> 📒 微信版本: 4.2.1.13(270605)\
+> 💻 设备: M1 Max macOS 27.3 Golden Gate RC (26C60)\
+> 📒 微信版本: 4.2.1.97(270689)\
 > ❌ 不支持 Intel 版本\
 > ❌ 不支持 MAS 版本
 > 
-> MD5: a3e511d58d91ff9f0012a8651181ef51\
-> SHA1: b89a78abcf842c5d710d505a6263666b979f2098\
-> SHA256: 7d4515eba38a8b46b639f55c24629bd9668d99b0125c6b034f48bb32cb4850ad\
-> MCP SHA256: 3c731646b1b660dfc3ae206936cd9559a7af6435e89592508093af4ae582811a
+> MD5: 81568d44f45d2e260d67eb3563ac6e3c\
+> SHA1: 803ecd41eb231b7a9d3b6db8fba760b2ccf7b686\
+> SHA256: 1bfe6dba5056d57b16acfa61c2d87c2370d690e1e005227d0f4516f654e73f16\
+> MCP SHA256: 9681da43cb11991279b2a63c683ed839a266a47c5116f3332f25d4174062f00d
 > 
-> 安装包 pkg SHA 256: 8f1275a759a05dc4d07565058e52877e437f7da452c5ea6ce90bfb705f8187e1
+> 安装包 pkg SHA 256: bf8dc13d1f45a5075035882f767a969f47b9a50588679f20105e183003155302
 
 # 支持版本(点击版本或立即下载即可下载原版)
 
@@ -27,15 +27,13 @@
 
 |   版本   | 版本号 | 支持 |  需要插件版本   | 下载原版                                                                                          |
 |:--------:|:------:|:----:|:---------------:|---------------------------------------------------------------------------------------------------|
-| 4.2.1.13 | 270605 |  ✅  | 2.17.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.13_270605.dmg) |
-| 4.2.1.12 | 270604 |  ✅  | 2.17.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.12_270604.dmg) |
-| 4.2.1.11 | 270603 |  ✅  | 2.17.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.11_270603.dmg) |
-| 4.2.1.10 | 270602 |  ✅  | 2.17.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.10_270602.dmg) |
-| 4.2.1.9 | 270601 |  ✅  | 2.17.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.9_270601.dmg) |
-| 4.2.1.8 | 270600 |  ✅  | 2.17.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.8_270600.dmg) |
-| 4.2.1.7 | 270599 |  ✅  | 2.17.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.7_270599.dmg) |
-| 4.2.1.6 | 270598 |  ✅  | 2.17.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.6_270598.dmg) |
-| 4.2.1.5 | 270597 |  ✅  | 2.17.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.5_270597.dmg) |
+| 4.2.1.97 | 270689 |  ✅  | 2.18.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.97_270689.dmg) |
+| 4.2.1.96 | 270688 |  ✅  | 2.18.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.96_270688.dmg) |
+| 4.2.1.53 | 270645 |  ✅  | 2.18.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.53_270645.dmg) |
+| 4.2.1.52 | 270644 |  ✅  | 2.18.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.52_270644.dmg) |
+| 4.2.1.51 | 270643 |  ✅  | 2.18.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.51_270643.dmg) |
+| 4.2.1.50 | 270642 |  ✅  | 2.18.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.50_270642.dmg) |
+| 4.2.1.49 | 270641 |  ✅  | 2.18.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.49_270641.dmg) |
 
 ## 历史支持版本
 <details>
@@ -173,6 +171,15 @@
 | 4.2.0.54 | 270390 |  ✅  | 2.15.3 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.0.54_270390.dmg) |
 | 4.2.1.3 | 270595 |  ✅  | 2.16.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.3_270595.dmg) |
 | 4.2.1.4 | 270596 |  ✅  | 2.16.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.4_270596.dmg) |
+| 4.2.1.5 | 270597 |  ✅  | 2.17.0 / 2.17.1 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.5_270597.dmg) |
+| 4.2.1.6 | 270598 |  ✅  | 2.17.0 / 2.17.1 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.6_270598.dmg) |
+| 4.2.1.7 | 270599 |  ✅  | 2.17.0 / 2.17.1 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.7_270599.dmg) |
+| 4.2.1.8 | 270600 |  ✅  | 2.17.0 / 2.17.1 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.8_270600.dmg) |
+| 4.2.1.9 | 270601 |  ✅  | 2.17.0 / 2.17.1 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.9_270601.dmg) |
+| 4.2.1.10 | 270602 |  ✅  | 2.17.0 / 2.17.1 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.10_270602.dmg) |
+| 4.2.1.11 | 270603 |  ✅  | 2.17.0 / 2.17.1 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.11_270603.dmg) |
+| 4.2.1.12 | 270604 |  ✅  | 2.17.0 / 2.17.1 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.12_270604.dmg) |
+| 4.2.1.13 | 270605 |  ✅  | 2.17.0 / 2.17.1 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.13_270605.dmg) |
 
 </details>
 
@@ -180,13 +187,18 @@
 
 **更多更新日志，请查看 [更新日志](change-log.md)**
 
-## 2.17.1 (2026.12.01)
+## 2.18.0 (2026.12.09)
 
-1. feat: 新增 MCP【通讯录标签查询】。可查看当前账号的全部标签、每个标签的人数和成员名单，也可查看好友资料及其所属标签。
-2. feat: 新增 MCP【好友管理】。可修改或清除好友备注，查看和调整「仅聊天」「不让对方看我的朋友圈」「不看对方朋友圈」三项朋友权限。
-3. feat: 新增 MCP【标签管理】。可新建、重命名和删除标签，也可批量将好友加入或移出指定标签，每次最多 100 人。
-4. fix: 修复【自动下载媒体】的好友和群聊规则无法保存的问题。
-
+1. feat: 支持 Mac 微信 4.2.1.49 至 4.2.1.53，以及 4.2.1.96、4.2.1.97。
+2. feat: 新增【红包自动领取暂停时段】。可全局设置，也可为指定好友或群聊单独设置
+3. feat: 新增 MCP【会话与消息操作】。可查看会话未读状态、最近一条消息的时间和摘要，将指定会话标为已读，发送收藏表情、撤回本人符合条件的消息或收藏聊天消息，经确认后也可置顶群消息。
+4. feat: 新增 MCP【群聊管理】。可查看群成员角色、邀请或移出成员、修改群名、获取群二维码、查看和编辑纯文字群公告、设置入群确认及个人群设置，也可保留本机聊天记录退出普通群。
+5. feat: 扩充 MCP【好友管理】。可查看和通过好友申请，按微信号添加好友或向群成员发起申请，设置星标和黑名单，删除好友并保留聊天记录，也可向好友或群聊推荐好友名片。支持按需查看好友资料中可见的性别、省份和城市。
+6. feat: 新增 MCP【语音与文件保存】。可将聊天语音保存为 WAV、读取微信已有的语音转写，并保存聊天中的普通文件。本机缺少附件时可授权微信补下载。
+7. feat: 新增 MCP【朋友圈发表与删除】。可发表文字、图片或视频，按好友或标签设置可见范围，并提醒指定好友。也可删除本人已发表的朋友圈。
+8. feat: 新增 MCP【收藏笔记】。可新建文字笔记、编辑笔记文字并保留原附件、删除笔记，或将笔记分享给一位好友。支持读取和导出聊天中分享的笔记附件，并按会话规则自动下载其中的图片和视频。
+9. feat: 新增 MCP【多开连接状态】。可查看各微信实例的版本、登录状态、MCP 开关和连接状态，便于排查账号列表为空的问题。
+10. fix: 修复【自动下载媒体】无法识别部分图片原图大小的问题。MCP 单张图片读取在明确允许下载时会优先尝试获取原图，原图不可用时再返回可用的普通图或缩略图。
 
 <a href="https://www.star-history.com/?repos=X1a0He%2FX1a0HeWeChatPlugin&type=date&legend=top-left">
  <picture>
@@ -204,7 +216,7 @@
     * [最新支持版本](#最新支持版本)
     * [历史支持版本](#历史支持版本)
 * [📝更新日志](#更新日志)
-    * [2.17.1 (2026.12.01)](#2171-20261201)
+    * [2.18.0 (2026.12.09)](#2180-20261209)
 * [目录](#目录)
 * [如何安装](#如何安装)
     * [步骤](#步骤)
