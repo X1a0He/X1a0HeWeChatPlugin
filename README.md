@@ -1,25 +1,25 @@
 # X1a0He Plugin 2 for macOS 使用说明
 
 ![platform](https://img.shields.io/badge/platform-macos-blue.svg)
-[![release](https://img.shields.io/badge/release-v2.18.0-brightgreen.svg)](https://github.com/X1a0He/X1a0HeWeChatPlugin/releases)
-![support](https://img.shields.io/badge/support-%204.2.1.97-blue.svg)
+[![release](https://img.shields.io/badge/release-v2.19.0-brightgreen.svg)](https://github.com/X1a0He/X1a0HeWeChatPlugin/releases)
+![support](https://img.shields.io/badge/support-%204.2.1.99-blue.svg)
 
 
 ![](images/WeChatMainMockUp.png)
 
 
 > ✅ 已在以下环境中测试通过\
-> 💻 设备: M1 Max macOS 27.3 Golden Gate RC (26C60)\
-> 📒 微信版本: 4.2.1.97(270689)\
+> 💻 设备: M1 Max macOS 27.4 Golden Gate Beta (26D5036g)\
+> 📒 微信版本: 4.2.1.99(270691)\
 > ❌ 不支持 Intel 版本\
 > ❌ 不支持 MAS 版本
 > 
-> MD5: 81568d44f45d2e260d67eb3563ac6e3c\
-> SHA1: 803ecd41eb231b7a9d3b6db8fba760b2ccf7b686\
-> SHA256: 1bfe6dba5056d57b16acfa61c2d87c2370d690e1e005227d0f4516f654e73f16\
-> MCP SHA256: 9681da43cb11991279b2a63c683ed839a266a47c5116f3332f25d4174062f00d
+> MD5: 7905766aa3e55383a41dd6d52a3819ca\
+> SHA1: 0616c58f97df8ce9c42cdf7179172c4925e6285f\
+> SHA256: 0ec0f57de3c30e716a0469ee57e46f35162c5da6501933edf293549bf2a6aedd\
+> MCP SHA256: 72cfa9eb75f0f37c14e46481218cf7442160fa2aa01334349a11bd5c899085f6
 > 
-> 安装包 pkg SHA 256: bf8dc13d1f45a5075035882f767a969f47b9a50588679f20105e183003155302
+> 安装包 pkg SHA 256: 94609757eef6c16acc329272d9287191049a817733a36fd280c71962715ebbac
 
 # 支持版本(点击版本或立即下载即可下载原版)
 
@@ -27,13 +27,8 @@
 
 |   版本   | 版本号 | 支持 |  需要插件版本   | 下载原版                                                                                          |
 |:--------:|:------:|:----:|:---------------:|---------------------------------------------------------------------------------------------------|
-| 4.2.1.97 | 270689 |  ✅  | 2.18.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.97_270689.dmg) |
-| 4.2.1.96 | 270688 |  ✅  | 2.18.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.96_270688.dmg) |
-| 4.2.1.53 | 270645 |  ✅  | 2.18.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.53_270645.dmg) |
-| 4.2.1.52 | 270644 |  ✅  | 2.18.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.52_270644.dmg) |
-| 4.2.1.51 | 270643 |  ✅  | 2.18.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.51_270643.dmg) |
-| 4.2.1.50 | 270642 |  ✅  | 2.18.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.50_270642.dmg) |
-| 4.2.1.49 | 270641 |  ✅  | 2.18.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.49_270641.dmg) |
+| 4.2.1.99 | 270691 |  ✅  | 2.19.0 | [立即下载](https://dldir1.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.99_270691.dmg) |
+| 4.2.1.98 | 270690 |  ✅  | 2.19.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.98_270690.dmg) |
 
 ## 历史支持版本
 <details>
@@ -180,6 +175,13 @@
 | 4.2.1.11 | 270603 |  ✅  | 2.17.0 / 2.17.1 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.11_270603.dmg) |
 | 4.2.1.12 | 270604 |  ✅  | 2.17.0 / 2.17.1 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.12_270604.dmg) |
 | 4.2.1.13 | 270605 |  ✅  | 2.17.0 / 2.17.1 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.13_270605.dmg) |
+| 4.2.1.49 | 270641 |  ✅  | 2.18.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.49_270641.dmg) |
+| 4.2.1.50 | 270642 |  ✅  | 2.18.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.50_270642.dmg) |
+| 4.2.1.51 | 270643 |  ✅  | 2.18.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.51_270643.dmg) |
+| 4.2.1.52 | 270644 |  ✅  | 2.18.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.52_270644.dmg) |
+| 4.2.1.53 | 270645 |  ✅  | 2.18.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.53_270645.dmg) |
+| 4.2.1.96 | 270688 |  ✅  | 2.18.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.96_270688.dmg) |
+| 4.2.1.97 | 270689 |  ✅  | 2.18.0 | [立即下载](https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.97_270689.dmg) |
 
 </details>
 
@@ -187,18 +189,15 @@
 
 **更多更新日志，请查看 [更新日志](change-log.md)**
 
-## 2.18.0 (2026.12.09)
+## 2.19.0 (2026.12.16)
 
-1. feat: 支持 Mac 微信 4.2.1.49 至 4.2.1.53，以及 4.2.1.96、4.2.1.97。
-2. feat: 新增【红包自动领取暂停时段】。可全局设置，也可为指定好友或群聊单独设置
-3. feat: 新增 MCP【会话与消息操作】。可查看会话未读状态、最近一条消息的时间和摘要，将指定会话标为已读，发送收藏表情、撤回本人符合条件的消息或收藏聊天消息，经确认后也可置顶群消息。
-4. feat: 新增 MCP【群聊管理】。可查看群成员角色、邀请或移出成员、修改群名、获取群二维码、查看和编辑纯文字群公告、设置入群确认及个人群设置，也可保留本机聊天记录退出普通群。
-5. feat: 扩充 MCP【好友管理】。可查看和通过好友申请，按微信号添加好友或向群成员发起申请，设置星标和黑名单，删除好友并保留聊天记录，也可向好友或群聊推荐好友名片。支持按需查看好友资料中可见的性别、省份和城市。
-6. feat: 新增 MCP【语音与文件保存】。可将聊天语音保存为 WAV、读取微信已有的语音转写，并保存聊天中的普通文件。本机缺少附件时可授权微信补下载。
-7. feat: 新增 MCP【朋友圈发表与删除】。可发表文字、图片或视频，按好友或标签设置可见范围，并提醒指定好友。也可删除本人已发表的朋友圈。
-8. feat: 新增 MCP【收藏笔记】。可新建文字笔记、编辑笔记文字并保留原附件、删除笔记，或将笔记分享给一位好友。支持读取和导出聊天中分享的笔记附件，并按会话规则自动下载其中的图片和视频。
-9. feat: 新增 MCP【多开连接状态】。可查看各微信实例的版本、登录状态、MCP 开关和连接状态，便于排查账号列表为空的问题。
-10. fix: 修复【自动下载媒体】无法识别部分图片原图大小的问题。MCP 单张图片读取在明确允许下载时会优先尝试获取原图，原图不可用时再返回可用的普通图或缩略图。
+1. feat: 支持 Mac 微信 4.2.1.98、4.2.1.99。
+2. feat: 新增【屏蔽自动化采集】。键鼠事件采集、键鼠事件上报、设备环境采集、输入来源与按键分析、RPA 限制和截图限制均可单独设置。可按账号查看本机的拦截和放行记录。
+3. feat: 优化【自动下载媒体】。聊天图片原图大小未知、超过上限或确认下载失败时，优先使用已缓存的普通大图。没有缓存时，仅在普通大图大小已知且未超限时自动下载。「最近下载记录」会区分原图和普通大图。
+4. feat: 新增 MCP【领取红包与接收转账】。即使未开启自动领取，也可指定一条消息领取红包或接收转账。转账经微信确认到账后才会显示成功。
+5. feat: 支持通过 MCP 读取私聊和群聊中的【礼物卡片】，可查看礼物标题、赠送寄语、商品名称和开奖时间说明等信息。
+6. feat: 新增 MCP【多图发送】。一次可发送 2 至 9 张图片，默认按指定顺序逐张展示。发送 3 张及以上时，可选择微信原生的「发送后合并展示照片」。
+7. fix: 修复通过 MCP 频繁查询聊天记录、每次只看前几页时可能提示繁忙的问题。普通历史查询可按消息位置继续翻页，不再受 15 分钟闲置期限限制。
 
 <a href="https://www.star-history.com/?repos=X1a0He%2FX1a0HeWeChatPlugin&type=date&legend=top-left">
  <picture>
@@ -216,7 +215,7 @@
     * [最新支持版本](#最新支持版本)
     * [历史支持版本](#历史支持版本)
 * [📝更新日志](#更新日志)
-    * [2.18.0 (2026.12.09)](#2180-20261209)
+    * [2.19.0 (2026.12.16)](#2190-20261216)
 * [目录](#目录)
 * [如何安装](#如何安装)
     * [步骤](#步骤)
